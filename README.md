@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/teuzinresenha?tab=repositories"><img alt="Repositórios públicos" src="https://img.shields.io/badge/reposit%C3%B3rios-p%C3%BAblicos-0a84ff?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="#resenha-code"><img alt="Resenha Code" src="https://img.shields.io/badge/Resenha%20Code-v1.0.0%20beta-30d158?style=for-the-badge" /></a>
-  <a href="https://github.com/teuzinresenha/resenha-code#-contribuir"><img alt="Colaboradores bem-vindos" src="https://img.shields.io/badge/colaboradores-bem--vindos-ff9f0a?style=for-the-badge" /></a>
+  <a href="https://github.com/teuzinresenha/resenha-code#contribuir"><img alt="Colaboradores bem-vindos" src="https://img.shields.io/badge/colaboradores-bem--vindos-ff9f0a?style=for-the-badge" /></a>
 </p>
 
 ## Sobre mim
